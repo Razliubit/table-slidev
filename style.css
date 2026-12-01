@@ -1,0 +1,95 @@
+/* PerfxTreeTable 技术分享 · 全局视觉样式 */
+
+/* 标题：深蓝 + 字重，section 转场页保持白色 */
+.slidev-layout:not(.section):not(.end):not(.cover) h1 {
+  color: #1e3a8a;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+/* 关键数字 */
+.kpi {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #1d4ed8;
+  letter-spacing: -0.03em;
+}
+
+/*  emphasis 词：浅蓝底+深蓝字 */
+.hl {
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+/* 标签徽章 */
+.badge {
+  display: inline-block;
+  padding: 2px 12px;
+  border-radius: 9999px;
+  font-size: 0.78em;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* 表格：表头底色 + 斑马纹 */
+.slidev-layout table {
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  font-size: 0.92em;
+}
+.slidev-layout th {
+  background: #eff6ff;
+  color: #1e40af;
+  font-weight: 700;
+  text-align: left;
+}
+.slidev-layout tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+.slidev-layout td,
+.slidev-layout th {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* 引用金句：左侧色条 */
+.slidev-layout blockquote {
+  border-left: 4px solid #2563eb;
+  padding-left: 1rem;
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+/* 流程步骤卡 */
+.step {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #3b82f6;
+  background: #f8fafc;
+}
+.step-title {
+  font-weight: 700;
+  color: #1e40af;
+}
+
+/* section 转场页：背景渐变 */
+.slidev-layout.section {
+  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 60%, #3b82f6 100%);
+}
+.slidev-layout.section h1 {
+  color: #ffffff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 结束页：淡蓝底 + 深蓝字，避免白字压在浅底上 */
+.slidev-layout.end {
+  background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+  color: #1e3a8a;
+}
+.slidev-layout.end h1,
+.slidev-layout.end h2,
+.slidev-layout.end p {
+  color: #1e3a8a;
+}
